@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "dev": "cd zepto-frontend && npm run dev"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.13.0"
+  }
+}

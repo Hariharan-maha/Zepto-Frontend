@@ -1,0 +1,9 @@
+Django>=4.2
+djangorestframework
+django-cors-headers
+stripe
+djangorestframework-simplejwt
+python-dotenv
+Pillow
+django-filter
+psycopg2-binary
